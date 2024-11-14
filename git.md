@@ -1,3 +1,4 @@
 # Git
 
-![Git workflow](../assets/workflow.png)
+[[/assets/workflow.png|Git workflow]]
+![Git workflow](./images/workflow.png)
